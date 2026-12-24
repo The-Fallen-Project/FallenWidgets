@@ -1,0 +1,30 @@
+{
+	"BUILD_DIR" : "/home/beastcodz/Development/FallenWidgets/build/fallenwidgets_autogen",
+	"CMAKE_BINARY_DIR" : "/home/beastcodz/Development/FallenWidgets/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/beastcodz/Development/FallenWidgets/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/beastcodz/Development/FallenWidgets",
+	"CMAKE_SOURCE_DIR" : "/home/beastcodz/Development/FallenWidgets",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Unix Makefiles",
+	"INCLUDE_DIR" : "/home/beastcodz/Development/FallenWidgets/build/fallenwidgets_autogen/include",
+	"INPUTS" : 
+	[
+		"/home/beastcodz/Development/FallenWidgets/qml/Main.qml",
+		"/home/beastcodz/Development/FallenWidgets/qml/widgets/TaskStyle.qml",
+		"/home/beastcodz/Development/FallenWidgets/qml/widgets/DateStyle.qml",
+		"/home/beastcodz/Development/FallenWidgets/qml/widgets/qmldir",
+		"/home/beastcodz/Development/FallenWidgets/qml/widgets/TaskWidget.qml",
+		"/home/beastcodz/Development/FallenWidgets/qml/widgets/BaseWidget.qml"
+	],
+	"LOCK_FILE" : "/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/fallenwidgets_autogen.dir/AutoRcc_qml_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "qml" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_qml.cpp",
+	"RCC_EXECUTABLE" : "/usr/bin/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/fallenwidgets_autogen.dir/AutoRcc_qml_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/beastcodz/Development/FallenWidgets/qml.qrc",
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

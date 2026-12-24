@@ -1,0 +1,9 @@
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/fallenwidgets.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/edit_cache.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/rebuild_cache.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/list_install_components.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/install.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/install/local.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/install/strip.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/fallenwidgets_autogen_timestamp_deps.dir
+/home/beastcodz/Development/FallenWidgets/build/CMakeFiles/fallenwidgets_autogen.dir

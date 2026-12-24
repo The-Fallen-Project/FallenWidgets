@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/widgets/BaseWidget.qml</file>
+        <file>qml/widgets/TaskWidget.qml</file>
+        <file>qml/widgets/TaskStyle.qml</file>
+        <file>qml/widgets/DateStyle.qml</file>
+        <file>qml/widgets/qmldir</file>
+    </qresource>
+</RCC>

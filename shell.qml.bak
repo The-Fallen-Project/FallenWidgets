@@ -1,0 +1,52 @@
+import QtQuick
+import Quickshell
+import Quickshell.Wayland
+import "qml.widgets"
+
+/**
+ * FallenWidgets — Quickshell entry point.
+ *
+ * Runs the custom TaskWidget on Hyprland's `bottom` layer-shell layer
+ * (layer level 1): above the wallpaper, below normal windows, with no
+ * screen-space reservation and no keyboard focus.
+ *
+ * Run with:  qs -p ~/Development/FallenWidgets
+ */
+ShellRoot {
+    // Widget position (x,y in px from bottom-right corner origin).
+    // Loaded from position.json on first run; updated by widget right-drag.
+    property int widgetX: 40
+    property int widgetY: 40
+
+    // Bottom-right: custom day/task widget, 40px from the screen edges.
+    PanelWindow {
+        id: tasksWindow
+
+        color: "transparent"
+
+        WlrLayershell.layer: WlrLayer.Bottom
+        WlrLayershell.namespace: "fallenwidgets"
+        WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
+        exclusionMode: ExclusionMode.Ignore
+
+        anchors {
+            bottom: true
+            right: true
+        }
+
+        // Dynamically pull position from TaskWidget so drag-update is immediate
+        margins {
+            bottom: tasks.widgetY
+            right: tasks.widgetX
+        }
+
+        implicitWidth: tasks.implicitWidth
+        implicitHeight: tasks.implicitHeight
+
+        TaskWidget {
+            id: tasks
+            x: 0
+            y: 0
+        }
+    }
+}

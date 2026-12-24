@@ -1,0 +1,8 @@
+module FallenWidgets
+BaseWidget 1.0 BaseWidget.qml
+TaskWidget 1.0 TaskWidget.qml
+TaskStyle 1.0 TaskStyle.qml
+DateStyle 1.0 DateStyle.qml
+BatteryWidget 1.0 BatteryWidget.qml
+BatteryRing 1.0 BatteryRing.qml
+WeatherWidget 1.0 WeatherWidget.qml
